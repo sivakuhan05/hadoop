@@ -1,0 +1,25 @@
+movieId,title,genre,rating
+1,Toy Story,Animation,4.5
+2,Finding Nemo,Animation,4.7
+3,Frozen,Animation,4.7
+4,Inception,Sci-Fi,4.8
+5,Interstellar,Sci-Fi,4.7
+6,Matrix,Sci-Fi,4.6
+7,The Dark Knight,Action,4.9
+8,Gladiator,Action,4.8
+9,Mad Max Fury Road,Action,4.7
+10,Avengers Endgame,Action,4.6
+11,John Wick,Action,4.5
+12,The Raid,Action,4.4
+13,Blade Runner 2049,Sci-Fi,4.5
+14,Arrival,Sci-Fi,4.4
+15,Dune,Sci-Fi,4.6
+16,Up,Animation,4.6
+17,Coco,Animation,4.8
+18,Spirited Away,Animation,4.9
+19,Parasite,Thriller,4.8
+20,Gone Girl,Thriller,4.5
+21,Prisoners,Thriller,4.6
+22,The Shawshank Redemption,Drama,4.9
+23,Forrest Gump,Drama,4.7
+24,Whiplash,Drama,4.8
